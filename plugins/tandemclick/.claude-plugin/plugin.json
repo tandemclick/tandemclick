@@ -2,7 +2,7 @@
   "name": "tandemclick",
   "displayName": "TandemClick",
   "version": "1.0.0",
-  "description": "Operate desktop apps on your Mac or Windows PC with your own cursor, keyboard and clipboard, in background windows. A skill for the TandemClick tools plus its web connector.",
+  "description": "Claude operates the desktop apps on your Mac or Windows PC with its own cursor, keyboard and clipboard, in background windows. A skill for the TandemClick tools plus its web connector.",
   "author": {
     "name": "TandemClick",
     "email": "hello@tandemclick.com",
