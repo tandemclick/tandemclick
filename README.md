@@ -33,7 +33,7 @@ Several agents can work at the same time, each with its own cursor. Input goes t
 1. Download the DMG from [tandemclick.com/download](https://tandemclick.com/download/). It is signed and notarized.
 2. Open the DMG, drag TandemClick into Applications and open it from there.
 3. Allow the two macOS permissions the setup asks for: Accessibility (to click, type and scroll in apps) and Screen Recording (to see the windows the agent works in). If macOS later asks whether TandemClick may bypass the private window picker, choose Allow.
-4. Click **Connect automatically** (see below).
+4. Under **Where do you use AI?**, choose **An app on this Mac**, then click **Connect automatically** (see below). For claude.ai or ChatGPT, choose Claude or ChatGPT instead (see [Claude and ChatGPT in the browser](#claude-and-chatgpt-in-the-browser)).
 
 With Homebrew (Homebrew 7 asks you to trust a tap before it loads it):
 
@@ -94,9 +94,9 @@ Every action returns the window's new state (screenshot and elements), so the ag
 
 claude.ai and ChatGPT cannot start local programs, so they connect to the remote MCP endpoint `https://tandemclick.com/mcp`, which relays to the TandemClick app on your computer.
 
-1. In TandemClick, open **Claude or ChatGPT online** and turn on web connections. The app shows a connection code (valid 10 minutes, single use).
-2. In Claude, add a custom connector under Customize > Connectors with the URL `https://tandemclick.com/mcp`. In ChatGPT, add a custom MCP server under Plugins with the same URL and OAuth.
-3. Claude or ChatGPT opens a page on tandemclick.com. Enter the code there.
+1. In TandemClick's setup, under **Where do you use AI?**, choose **Claude** or **ChatGPT**. This turns on **Allow ChatGPT and Claude in the browser** and shows each step with a picture.
+2. For Claude, click **Open Claude**: Claude opens its "Add custom connector" dialog with `https://tandemclick.com/mcp` filled in; click Continue, Confirm and add, then Connect. In ChatGPT, add a custom MCP server under Plugins with the same URL and OAuth.
+3. Claude or ChatGPT opens a page on tandemclick.com. Enter the connection code the app shows (valid 10 minutes, single use).
 
 The app lists each connection with a Disconnect button. Your computer must be on with TandemClick running. Tool calls and results pass through tandemclick.com in memory only and are not stored. Which Claude and ChatGPT plans allow custom connectors, and how it works: [docs/web-bridge.md](docs/web-bridge.md).
 

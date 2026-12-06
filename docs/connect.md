@@ -4,7 +4,7 @@ TandemClick is an MCP server. Local clients start it as a program on your comput
 
 ## Automatic setup (recommended)
 
-Open TandemClick. On the Mac, the setup asks for Accessibility and Screen Recording first; Windows has no such switch. Then click **Connect automatically**. TandemClick looks for these clients and adds itself to each one it finds:
+Open TandemClick. On the Mac, the setup asks for Accessibility and Screen Recording first; Windows has no such switch. Then, under **Where do you use AI?**, choose **An app on this Mac** (on Windows: **An app on this PC**) and click **Connect automatically**. TandemClick looks for these clients and adds itself to each one it finds:
 
 | Client | Mac | Windows |
 | --- | --- | --- |

@@ -67,7 +67,7 @@ If a page asks you to prove you are human, stop and ask the user to complete tha
 
 ## When a call fails
 
-- "TandemClick is not running or not connected on the user's computer": ask the user to open TandemClick and, for Claude in the browser, to turn on **Claude or ChatGPT online** in its setup.
+- "TandemClick is not running or not connected on the user's computer": ask the user to open TandemClick and, for Claude in the browser, to turn on **Allow ChatGPT and Claude in the browser** in its setup.
 - "TandemClick trial ended": tell the user the trial is over and that they can choose a plan in the app.
 - An element index that no longer fits: call `get_app_state` for a fresh state and continue from there.
 - Missing permissions on the Mac: ask the user to allow Accessibility and Screen Recording for TandemClick in System Settings > Privacy & Security.

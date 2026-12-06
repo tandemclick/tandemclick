@@ -15,8 +15,8 @@ On claude.ai and in Cowork, add it from the plugin directory once it is listed t
 ## What you need
 
 - The TandemClick app on your computer: macOS 15 or later, or Windows 10 or 11 (beta). Download it from [tandemclick.com/download](https://tandemclick.com/download/). It is a paid app with a 7-day free trial, no card needed; then $12.99 per month or $69.99 per year.
-- For claude.ai and Cowork: in the app, open **Claude or ChatGPT online**, turn on web connections and keep the connection code ready. When you connect the plugin's connector, Claude opens a page on tandemclick.com where you enter that code.
-- For Claude Code: the app's **Connect automatically** adds a local connection, which is faster. The skill works with either connection.
+- For claude.ai and Cowork: in the app's setup, under **Where do you use AI?**, choose **Claude**. The app turns on **Allow ChatGPT and Claude in the browser** and shows a connection code. When you connect the plugin's connector, Claude opens a page on tandemclick.com where you enter that code.
+- For Claude Code: under **Where do you use AI?**, choose **An app on this Mac** (or **PC**) and click **Connect automatically**; this adds a local connection, which is faster. The skill works with either connection.
 
 ## What the plugin runs and sends
 

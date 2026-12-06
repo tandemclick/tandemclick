@@ -6,7 +6,7 @@
 
 **"TandemClick needs an internet connection once to start the free 7-day trial."** Connect the computer to the internet and try again.
 
-**"TandemClick is not running or not connected on the user's computer."** (claude.ai, ChatGPT) Open TandemClick on that computer and check that **Claude or ChatGPT online** is turned on. The computer must be awake and online.
+**"TandemClick is not running or not connected on the user's computer."** (claude.ai, ChatGPT) Open TandemClick on that computer and check that **Allow ChatGPT and Claude in the browser** is turned on (setup window, **Claude or ChatGPT in the browser** > Manage). The computer must be awake and online.
 
 **The connection code is not accepted.** Codes work once and for 10 minutes. Get a new one in the app.
 

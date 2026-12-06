@@ -7,9 +7,9 @@ Windows 10 (version 1903 or later) and Windows 11, x64 and ARM64. Same tools as 
 1. Download the ZIP for your PC from [tandemclick.com/download](https://tandemclick.com/download/).
 2. Right-click it, choose "Extract All", and open `TandemClick.exe` in the extracted folder. If your browser warns about the download, choose "Keep". The beta is not code-signed yet, so Windows SmartScreen asks once: "More info", then "Run anyway".
 3. Choose **Install for me**. No administrator rights are needed.
-4. Click **Connect automatically** to add TandemClick to Claude Code, Claude Desktop, Codex, Cursor and VS Code where installed, or **Set up by hand** for the entry to copy.
+4. Under **Where do you use AI?**, choose **An app on this PC** and click **Connect automatically** to add TandemClick to Claude Code, Claude Desktop, Codex, Cursor and VS Code where installed, or **Set up by hand** for the entry to copy.
 
-The setup reopens from Start menu > TandemClick. **Claude or ChatGPT online** (the web bridge) is in the Windows setup too.
+The setup reopens from Start menu > TandemClick. Claude and ChatGPT in the browser (the web bridge) are set up from the same question, **Where do you use AI?**
 
 ## How it works
 

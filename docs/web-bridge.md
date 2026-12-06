@@ -10,9 +10,9 @@ Your computer opens no port. The app keeps an outbound HTTPS connection to tande
 
 ## Set it up
 
-1. In TandemClick, open the setup window, choose **Claude or ChatGPT online** and turn on **Allow web connections**. The app shows a connection code such as `ABCD-EFGH`. It is valid for 10 minutes and works once.
+1. In TandemClick's setup window, under **Where do you use AI?**, choose **Claude** or **ChatGPT**. This turns on **Allow ChatGPT and Claude in the browser**, and the app guides you through the next steps with pictures. It shows a connection code such as `ABCD-EFGH`, valid for 10 minutes and single use.
 2. Add the connector in your AI:
-   - **Claude:** Customize > Connectors > Add connector > Add custom connector. URL: `https://tandemclick.com/mcp`.
+   - **Claude:** click **Open Claude** in the app, which opens Claude's "Add custom connector" dialog with the address filled in, then Continue, Confirm and add, Connect. By hand: Customize > Connectors > Add connector > Add custom connector. URL: `https://tandemclick.com/mcp`.
    - **ChatGPT:** Plugins > + > Add custom MCP server. URL: `https://tandemclick.com/mcp`, authentication OAuth.
 3. Your AI opens a TandemClick page on tandemclick.com. Enter the code there. The page names the AI that asks for access and the address it returns to.
 
