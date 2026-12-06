@@ -1,6 +1,6 @@
 {
   "name": "tandemclick",
-  "description": "TandemClick's Claude plugin: operate desktop apps with your own cursor, keyboard and clipboard.",
+  "description": "TandemClick's Claude plugin: Claude operates desktop apps with its own cursor, keyboard and clipboard.",
   "owner": {
     "name": "TandemClick",
     "email": "hello@tandemclick.com"
