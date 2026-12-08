@@ -3,13 +3,29 @@
   "name": "com.tandemclick/tandemclick",
   "title": "TandemClick",
   "description": "Own cursor, keyboard and clipboard for every AI agent to use Mac and Windows apps in the background",
-  "version": "1.1.23",
+  "version": "1.1.39",
   "websiteUrl": "https://tandemclick.com/",
+  "repository": {
+    "url": "https://github.com/tandemclick/tandemclick",
+    "source": "github"
+  },
   "icons": [
-    { "src": "https://tandemclick.com/favicon.svg", "mimeType": "image/svg+xml" },
-    { "src": "https://tandemclick.com/apple-touch-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
+    {
+      "src": "https://tandemclick.com/favicon.svg",
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "src": "https://tandemclick.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://tandemclick.com/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://tandemclick.com/mcp"
+    }
   ]
 }
