@@ -10,6 +10,8 @@ TandemClick is a Mac app (Windows version in beta) that gives AI agents their ow
 
 This repository holds the documentation, the issue tracker and the listing metadata for TandemClick. The app itself is closed source and is downloaded from [tandemclick.com/download](https://tandemclick.com/download/).
 
+**Found TandemClick in VS Code's MCP server list or another directory?** That entry only reaches the app, so install TandemClick first. Then, in its setup, choose **An app on this Mac** (**An app on this PC** on Windows) and click **Connect automatically**: TandemClick replaces the directory's entry with its direct local connection, so no connection code is needed. Restart VS Code afterwards.
+
 ## What every agent gets
 
 - **Its own cursor**, drawn on screen in its color with a name tag, so you see which agent is doing what.
@@ -53,7 +55,7 @@ TandemClick updates itself from signed update feeds.
 
 ## Connect your AI
 
-**Automatically.** The setup window finds Claude Code, Claude Desktop, Codex, Cursor and VS Code and adds TandemClick to each one it finds with one click. It adds a single MCP server named `tandemclick` (an entry from before the rename, named `shadowcursor`, becomes `tandemclick`) and changes nothing else in their settings; a backup of every changed file is kept. Start a new session of your agent afterwards so it loads the tools.
+**Automatically.** The setup window finds Claude Code, Claude Desktop, Codex, Cursor and VS Code and adds TandemClick to each one it finds with one click. It adds a single MCP server named `tandemclick` (an entry from before the rename, named `shadowcursor`, becomes `tandemclick`, and an entry for the remote endpoint `https://tandemclick.com/mcp`, as a registry adds it, is replaced by it) and changes nothing else in their settings; a backup of every changed file is kept. Start a new session of your agent afterwards so it loads the tools.
 
 **By hand.** For any other client that starts MCP servers over stdio (opencode, Gemini CLI, Zed, GitHub Copilot CLI and others), open TandemClick and choose **Set up manually**. It shows the exact command for this computer to paste into your client. [docs/connect.md](docs/connect.md) lists the entry for each client.
 

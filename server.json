@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.tandemclick/tandemclick",
   "title": "TandemClick",
-  "description": "Own cursor, keyboard and clipboard for every AI agent to use Mac and Windows apps in the background",
-  "version": "1.1.39",
+  "description": "AI agents use Mac and Windows apps with their own cursor. Needs the TandemClick app, 7 days free",
+  "version": "1.1.40",
   "websiteUrl": "https://tandemclick.com/",
   "repository": {
     "url": "https://github.com/tandemclick/tandemclick",

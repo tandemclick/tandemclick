@@ -14,7 +14,7 @@ Open TandemClick. On the Mac, the setup asks for Accessibility and Screen Record
 | Cursor | `~/.cursor/mcp.json` | `%USERPROFILE%\.cursor\mcp.json` |
 | VS Code | user `mcp.json` | user `mcp.json` |
 
-Only the entry named `tandemclick` is added or replaced (an entry from before the rename, named `shadowcursor`, is renamed, so a client never has two), and the previous version of every changed file is kept as a backup. Start a new session of your agent afterwards so it loads the tools. Clients that are not installed are listed as such; nothing is created for them.
+Only the entry named `tandemclick` is added or replaced (an entry from before the rename, named `shadowcursor`, is renamed, and an entry for the remote endpoint `https://tandemclick.com/mcp`, as VS Code adds it from the GitHub MCP Registry, is removed, so a client never has two), and the previous version of every changed file is kept as a backup. Start a new session of your agent afterwards so it loads the tools. Clients that are not installed are listed as such; nothing is created for them.
 
 On the Mac, run TandemClick from the Applications folder, not from the opened DMG: a read-only disk image cannot give your agent a lasting path to the server.
 
