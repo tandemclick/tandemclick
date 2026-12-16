@@ -12,6 +12,10 @@ There are several ways to let an AI agent use the apps on your computer. This pa
 
 - In the Codex and ChatGPT desktop apps on macOS, computer use can run a task in the background. On Windows it runs on the active desktop, takes over foreground input and needs the target app visible. It cannot automate terminal apps, and availability is limited by region. Source: [learn.chatgpt.com/docs/computer-use](https://learn.chatgpt.com/docs/computer-use).
 
+## ChatGPT Skydive
+
+- A voice and text assistant in the ChatGPT desktop app for Mac, launched on 14 December 2026. It sends a live video of the desktop to OpenAI's model, clicks and types in your apps on your screen, and answers with text, drawings and annotations on an overlay. Your mouse and typing take priority and can pause it. It needs macOS 26 or later; Windows is announced but not available. Plans: ChatGPT Pro 100, Pro 200 and Pro 500, except in the EEA, the UK and Switzerland, and a Business Premium seat everywhere ChatGPT is available; not Plus. Usage shares the ChatGPT and Codex allowance (5 to 25 hours a week depending on the plan), and listening counts even when you are silent. Sources: [openai.com/index/meet-skydive](https://openai.com/index/meet-skydive/), [help.openai.com/en/articles/20001745](https://help.openai.com/en/articles/20001745), checked on 16 December 2026.
+
 ## Open-source drivers
 
 - **Cua Driver** (MIT, cross-platform): background cursors per session, but sessions share keyboard and focus; `clipboard_write` replaces the system clipboard; it can use inactive Chrome tabs. Source: [cua.ai/docs](https://cua.ai/docs).
@@ -30,9 +34,10 @@ There are several ways to let an AI agent use the apps on your computer. This pa
 ## Where the others are the better choice
 
 - Built-in computer use costs nothing extra if your plan and client include it, and needs no other app.
+- Skydive takes spoken requests, answers on your screen and is fast; TandemClick has no voice control and shows no answers on screen.
 - Cua Driver and Peekaboo are free, open source and scriptable. Cua Driver runs on more platforms and can use inactive Chrome tabs.
 - For web pages only, a browser automation tool such as Playwright MCP is faster and more precise than any computer use.
 
 TandemClick's own limits are in the [README](../README.md#limits) and, for Windows, in [windows.md](windows.md).
 
-Longer comparisons: [Claude vs Codex computer use vs TandemClick](https://tandemclick.com/guides/claude-vs-codex-computer-use/), [Cua Driver vs TandemClick](https://tandemclick.com/guides/cua-driver-vs-tandemclick/), [Peekaboo vs TandemClick](https://tandemclick.com/guides/peekaboo-vs-tandemclick/).
+Longer comparisons: [Claude vs Codex computer use vs TandemClick](https://tandemclick.com/guides/claude-vs-codex-computer-use/), [Skydive alternative](https://tandemclick.com/guides/skydive-alternative/), [Cua Driver vs TandemClick](https://tandemclick.com/guides/cua-driver-vs-tandemclick/), [Peekaboo vs TandemClick](https://tandemclick.com/guides/peekaboo-vs-tandemclick/).

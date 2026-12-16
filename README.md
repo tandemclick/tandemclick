@@ -121,6 +121,8 @@ Claude and Codex have their own computer use, and there are good open-source dri
 
 Where the others are the better choice: built-in computer use needs nothing extra if your plan and client have it; Cua Driver and Peekaboo are free, open source and scriptable; Cua Driver can use inactive Chrome tabs.
 
+**OpenAI's Skydive** (December 2026) is a voice assistant in the ChatGPT app for Mac that works on your screen and answers with text and drawings there. It needs macOS 26 and ChatGPT Pro or a Business Premium seat; Pro users in the EU, the UK and Switzerland cannot get it yet, and there is no Windows version yet. TandemClick is the alternative if you use Claude or another AI, have no Pro plan, live in the EU or work on Windows: it works with the AI plan you already have, and each agent works in windows of its own. Skydive is stronger at voice and on-screen answers; TandemClick has neither. Comparison with sources: [Skydive alternative](https://tandemclick.com/guides/skydive-alternative/).
+
 ## Limits
 
 - Minimized and hidden windows cannot be seen or operated.
