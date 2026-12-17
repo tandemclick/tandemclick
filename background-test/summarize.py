@@ -1,0 +1,30 @@
+"""Recompute the background input comparison using Python 3, with no network or drivers."""
+import csv
+from collections import defaultdict
+from pathlib import Path
+
+
+def undisturbed(row):
+    return (
+        row["clipboard_changed"] == "False"
+        and all(int(row[key]) == 0 for key in (
+            "pointer_moved_px", "front_app_changes", "key_window_changes",
+            "chars_lost", "chars_foreign",
+        ))
+    )
+
+
+groups = defaultdict(list)
+with Path(__file__).with_name("runs.csv").open(newline="", encoding="utf-8") as file:
+    for row in csv.DictReader(file):
+        groups[row["tool"], row["version"], row["mode"]].append(row)
+
+print("Tool / version / mode | Attempts | Finished | Finished without interference | Characters lost")
+for group, runs in sorted(groups.items()):
+    if group[0] == "No tool (baseline)":
+        print(f"Controls without interference: {sum(map(undisturbed, runs))}/{len(runs)}")
+        continue
+    done = sum(row["finished"] == "True" for row in runs)
+    passed = sum(row["finished"] == "True" and undisturbed(row) for row in runs)
+    lost = sum(int(row["chars_lost"]) for row in runs)
+    print(" ".join(filter(None, group)), len(runs), done, passed, lost, sep=" | ")

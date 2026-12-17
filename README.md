@@ -12,6 +12,10 @@ This repository holds the documentation, the issue tracker and the listing metad
 
 **Found TandemClick in VS Code's MCP server list or another directory?** That entry only reaches the app, so install TandemClick first. Then, in its setup, choose **An app on this Mac** (**An app on this PC** on Windows) and click **Connect automatically**: TandemClick replaces the directory's entry with its direct local connection, so no connection code is needed. Restart VS Code afterwards.
 
+## Does background computer use interrupt typing?
+
+In our Mac test, all four drivers kept the pointer still in their default modes. Three still lost keystrokes in the front window. [Compare Cua Driver, agent-desktop, Peekaboo and TandemClick](background-test/) using the raw CSV and a short Python script. You can reproduce the totals without installing a driver.
+
 ## What every agent gets
 
 - **Its own cursor**, drawn on screen in its color with a name tag, so you see which agent is doing what.
@@ -121,7 +125,7 @@ Claude and Codex have their own computer use, and there are good open-source dri
 
 Where the others are the better choice: built-in computer use needs nothing extra if your plan and client have it; Cua Driver and Peekaboo are free, open source and scriptable; Cua Driver can use inactive Chrome tabs.
 
-**OpenAI's Skydive** (December 2026) is a voice assistant in the ChatGPT app for Mac that works on your screen and answers with text and drawings there. It needs macOS 26 and ChatGPT Pro or a Business Premium seat; Pro users in the EU, the UK and Switzerland cannot get it yet, and there is no Windows version yet. TandemClick is the alternative if you use Claude or another AI, have no Pro plan, live in the EU or work on Windows: it works with the AI plan you already have, and each agent works in windows of its own. Skydive is stronger at voice and on-screen answers; TandemClick has neither. Comparison with sources: [Skydive alternative](https://tandemclick.com/guides/skydive-alternative/).
+**Looking for a ChatGPT Skydive alternative?** [Check access by Mac version, region and plan](https://tandemclick.com/guides/skydive-alternative/#check). For voice control, compare Skydive, Freefall and Opensky. For several agents working in separate windows, try TandemClick. It has no voice interface. [Watch the Windows test](https://tandemclick.com/guides/skydive-alternative/#windows) to see a form filled behind Notepad while typing continues in front.
 
 ## Limits
 

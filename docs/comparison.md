@@ -1,6 +1,6 @@
 # How TandemClick compares
 
-There are several ways to let an AI agent use the apps on your computer. This page compares TandemClick with the built-in computer use of Claude and Codex and with open-source drivers, based on each vendor's own documentation as of November 2026. Products change quickly; check the linked sources before you decide.
+There are several ways to let an AI agent use the apps on your computer. This page compares TandemClick with the built-in computer use of Claude and Codex and with open-source drivers, based on each vendor's own documentation with links to the original sources. Products change quickly; check the linked sources before you decide.
 
 ## Claude computer use
 
@@ -14,9 +14,13 @@ There are several ways to let an AI agent use the apps on your computer. This pa
 
 ## ChatGPT Skydive
 
-- A voice and text assistant in the ChatGPT desktop app for Mac, launched on 14 December 2026. It sends a live video of the desktop to OpenAI's model, clicks and types in your apps on your screen, and answers with text, drawings and annotations on an overlay. Your mouse and typing take priority and can pause it. It needs macOS 26 or later; Windows is announced but not available. Plans: ChatGPT Pro 100, Pro 200 and Pro 500, except in the EEA, the UK and Switzerland, and a Business Premium seat everywhere ChatGPT is available; not Plus. Usage shares the ChatGPT and Codex allowance (5 to 25 hours a week depending on the plan), and listening counts even when you are silent. Sources: [openai.com/index/meet-skydive](https://openai.com/index/meet-skydive/), [help.openai.com/en/articles/20001745](https://help.openai.com/en/articles/20001745), checked on 16 December 2026.
+- A voice and text assistant in the ChatGPT desktop app for Mac, launched on 14 December 2026. It sends a live video of the desktop to OpenAI's model, clicks and types in your apps on your screen, and answers with text, drawings and annotations on an overlay. Your mouse and typing take priority and can pause it. It needs macOS 26 or later; Windows is announced but not available. Plans: ChatGPT Pro 100, Pro 200 and Pro 500, except in the EEA, the UK and Switzerland, and a Business Premium seat everywhere ChatGPT is available; not Plus. Usage shares the ChatGPT and Codex allowance, and listening counts even when you are silent. Sources: [openai.com/index/meet-skydive](https://openai.com/index/meet-skydive/), [help.openai.com/en/articles/20001745](https://help.openai.com/en/articles/20001745), checked on 17 December 2026.
+
+For voice, [Freefall](https://github.com/walidboulanouar/freefall) offers a background mode on Apple silicon Macs and [Opensky](https://github.com/saadkamal/opensky) offers a Windows x64 download. We have not benchmarked either. [Compare the options and check Skydive eligibility](https://tandemclick.com/guides/skydive-alternative/).
 
 ## Open-source drivers
+
+[Our background input test](../background-test/) includes the raw observations and a script to recompute the results.
 
 - **Cua Driver** (MIT, cross-platform): background cursors per session, but sessions share keyboard and focus; `clipboard_write` replaces the system clipboard; it can use inactive Chrome tabs. Source: [cua.ai/docs](https://cua.ai/docs).
 - **Peekaboo** (MIT, macOS 15): a scriptable CLI and MCP server; some actions need foreground consent, and there is no cursor overlay for targeted background input. Source: [github.com/openclaw/Peekaboo](https://github.com/openclaw/Peekaboo).
