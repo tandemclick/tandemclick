@@ -45,3 +45,16 @@ for task in sorted({row["task"] for row in default}):
         passed = sum(row["finished"] == "True" and undisturbed(row) for row in rows)
         declined = sum(row["tool_status"] == "refused" for row in rows)
         print(f"  {tool}: {passed}/{len(rows)} ({declined} declined)")
+
+# The December 21 follow-up publishes task totals, separately from the original observations.
+with Path(__file__).with_name("runs-100.csv").open(newline="", encoding="utf-8") as file:
+    totals = list(csv.DictReader(file))
+if sorted(row["task"] for row in totals) != ["canvas", "copy_paste", "two_agents"]:
+    raise ValueError("Expected one summary per follow-up task")
+fields = ("attempts", "completed", "passed_input_checks", "foreground_characters", "clipboard_changed_runs")
+print("TandemClick 1.1.45 | Attempts | Completed | Passed input checks | Foreground characters | Clipboard changes by run")
+for row in totals:
+    if int(row["attempts"]) != 100:
+        raise ValueError("Expected 100 attempts per task")
+    print(row["task"], *(row[key] for key in fields), sep=" | ")
+print("Total", *(sum(int(row[key]) for row in totals) for key in fields), sep=" | ")

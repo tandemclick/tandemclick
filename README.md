@@ -14,7 +14,7 @@ This repository holds the documentation, the issue tracker and the listing metad
 
 ## What can agents do while you type?
 
-In three Mac trials with TandemClick, two agents typed in separate apps while the window in front received all 207 test characters. TandemClick also copied and pasted in all three attempts without changing the user’s clipboard. [Compare the four tools on 13 tasks](background-test/) or [see how TandemClick 1.1.41 handles native menus](https://tandemclick.com/background-test/#menu-retest).
+With TandemClick 1.1.45, two agents filled their own fields correctly in 100 out of 100 trials. The front window received every one of the 5,951 characters sent to it. Across all three tasks, 300 of 300 finished and 298 passed every input check. [See the clipboard results and compare four tools](background-test/) or [read the test on the website](https://tandemclick.com/background-test/#typing).
 
 ## Can three AI models draw at the same time on one Mac?
 

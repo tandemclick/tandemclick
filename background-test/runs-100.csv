@@ -1,0 +1,4 @@
+tool,version,date,os,task,attempts,completed,passed_input_checks,foreground_characters,missing,unexpected,pointer_moved_runs,focus_changed_runs,clipboard_changed_runs,window_order_changed_runs,sharing_on_runs,sharing_transition_runs,sharing_off_runs,overlapping_type_calls_runs
+TandemClick,1.1.45,2026-12-21,macOS 26.6.2,two_agents,100,100,100,5951,0,0,0,0,0,0,10,0,90,86
+TandemClick,1.1.45,2026-12-21,macOS 26.6.2,copy_paste,100,100,98,9449,0,0,0,0,2,0,10,0,90,
+TandemClick,1.1.45,2026-12-21,macOS 26.6.2,canvas,100,100,100,5791,0,0,0,0,0,100,9,1,90,

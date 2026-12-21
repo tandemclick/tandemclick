@@ -1,6 +1,24 @@
 # Background computer use on macOS while someone types
 
-With TandemClick, two agents typed in separate apps while all 207 test characters reached a third window across three trials. The original clipboard also stayed intact in all three copy and paste trials. [See the results by task](https://tandemclick.com/background-test/#results-by-task).
+TandemClick 1.1.45 completed 300 tasks while a script typed 21,191 characters into another window. Every character arrived in order. The pointer stayed still and the same window kept keyboard focus.
+
+## December 21, 2026. One hundred trials per task
+
+| Task | Completed | Passed all input checks | Foreground characters |
+| --- | ---: | ---: | ---: |
+| Two agents typing | 100/100 | 100/100 | 5,951 |
+| Copy and paste | 100/100 | 98/100 | 9,449 |
+| Draw in Paint | 100/100 | 100/100 | 5,791 |
+
+We ran the three tasks in order for 100 rounds on macOS 26.6.2 in a virtual machine. Passing meant the task finished correctly without a tool error or any of the input changes defined below.
+
+- Both agents filled the correct fields. The two MCP typing calls overlapped in 86 runs. The field logs did not show enough intermediate edits to measure keystroke overlap.
+- All pastes put the right text in the destination. The system clipboard changed twice before the copy command, once before any tool call in that trial. Both changes counted against the result. Clipboard sharing was on for the first 29 trials. We disabled it during trial 30. All 270 subsequent trials passed. The cause of the two changes is unknown.
+- The stroke appeared in Safari in every trial. Window order across displays changed in all 100 drawing trials. We counted that separately from a change of active app or keyboard focus.
+
+[Download the task totals](runs-100.csv) or [read the measurement method](https://tandemclick.com/background-test/#input-checks). The file contains one summary per task. The sharing columns count trials before, during and after the change. The overlap column only applies to the two-agent task. The Python script sums these totals separately from the earlier comparison.
+
+## December 10 and 11, 2026. Four tools on 13 tasks
 
 The data below covers the December 10 and 11 test of TandemClick 1.1.40. In a [separate menu retest with 1.1.41](https://tandemclick.com/background-test/#menu-retest), every typed character arrived in all four runs. With a typing pause, the selection succeeded three times. With continuous typing, the tool asked the agent to retry.
 
@@ -16,7 +34,7 @@ The data below covers the December 10 and 11 test of TandemClick 1.1.40. In a [s
 
 The totals include refusals. The [task comparison](https://tandemclick.com/background-test/#results-by-task) marks tasks a tool declined in all three attempts.
 
-## How to read the data
+## How to read the original comparison
 
 TandemClick ran the test on December 10 and 11, 2026 in a macOS 26.6.2 virtual machine. A script typed six characters per second in the front window. Behind it each driver attempted 13 tasks three times. We also ran each task once with no driver input. These 13 controls had no interference. Their finished field is false because no agent was asked to finish anything.
 
