@@ -26,7 +26,7 @@ Claude Opus 5.5, GPT-6.2 Astra and Gemini 4 Neon each drew a pelican riding a bi
 - **Its own keyboard.** What an agent types arrives in its window and nowhere else.
 - **Its own clipboard.** Copy and paste inside an agent's work never touch your clipboard or another agent's.
 - **Its own windows.** It works in background windows, also when your windows cover them. Screenshots show only the window it works in.
-- **Human motion.** Curved pointer paths with natural speed and typing at about 200 words per minute with a human rhythm, so hover menus (in Safari), sliders, signature fields and date pickers react as they do to a person. An agent can draw a real pen stroke, for example to sign a PDF in Preview.
+- **Input speed.** Agents work at full speed in native apps. On web pages, use the default typing rhythm or turn on **Faster** in the menu bar on Mac or the system tray on Windows. [See what changed](https://tandemclick.com/changelog/).
 
 Several agents can work at the same time, each with its own cursor. Input goes to one app and one window only.
 

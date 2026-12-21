@@ -13,7 +13,7 @@ The setup reopens from Start menu > TandemClick. Claude and ChatGPT in the brows
 
 ## How it works
 
-Agents read windows through UI Automation (Java apps through the Java Access Bridge) plus a screenshot of that window, also when it is covered. Input goes to the target app's window, also while covered, with human timing for pointer motion and typing. Every agent gets its own drawn cursor with a name tag, its own input target and its own private text clipboard; copy and paste do not use the Windows clipboard. Hidden app windows are used in place, invisibly; no virtual machine, driver or extra monitor is needed. `launch_app` starts apps, files and URLs behind your windows; browsers open a URL in a new window, not as a tab in yours.
+Agents read windows through UI Automation (Java apps through the Java Access Bridge) plus a screenshot of that window, also when it is covered. Native apps run at full speed. On web pages, input is paced by default. From version 1.1.33, turn on **Faster** in the TandemClick tray menu to speed up web input too. Agents can request `pace: "fast"` for a single action. Use `screenshot: false` when the list of controls is enough to skip image capture. Every agent gets its own drawn cursor with a name tag, its own input target and its own private text clipboard; copy and paste do not use the Windows clipboard. Hidden app windows are used in place, invisibly; no virtual machine, driver or extra monitor is needed. `launch_app` starts apps, files and URLs behind your windows; browsers open a URL in a new window, not as a tab in yours.
 
 Input to the window you are working in is refused. An agent can use another window of the same app; its actions there, other than typing, wait for a pause in your typing.
 

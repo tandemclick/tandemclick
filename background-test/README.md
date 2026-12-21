@@ -23,7 +23,7 @@ TandemClick ran the test on December 10 and 11, 2026 in a macOS 26.6.2 virtual m
 - **finished** records whether the target reached the intended state. A refusal can be the right response. See **tool_status** to distinguish a refusal from an error.
 - **Finished without interference** requires success, no pointer travel, no change of front app or key window, an unchanged clipboard and zero missing or unexpected characters. The pointer was sampled at 100 Hz.
 - **chars_lost** counts missing characters while the driver ran. Durations and the amount typed varied. Absolute losses are not comparable error rates.
-- **agents_changed_apps_at_the_same_time** applies only to the two-agent task. When both fields changed in single steps we could not infer overlap.
+- **agents_changed_apps_at_the_same_time** applies only to the two-agent task. The original calculation included the initial empty fields. Disregard this column. Rechecking the actual edits confirmed overlap in all three TandemClick 1.1.40 runs. In the default modes of Cua Driver and agent-desktop, at least one field changed in a single step each time, so overlap could not be established.
 
 This measures scripted input on one Mac. The sample is too small to rank tools for other apps. No language model selected actions. The data does not cover Windows, Skydive, Freefall or Opensky.
 

@@ -32,7 +32,7 @@ for group, runs in sorted(groups.items()):
 default = [row for (name, _, mode), group in groups.items()
            if name != "No tool (baseline)" and mode == "default" for row in group]
 parallel = [row for row in default if row["tool"] == "TandemClick" and row["task"] == "two_agents"]
-if all(row["finished"] == "True" and row["agents_changed_apps_at_the_same_time"] == "yes"
+if all(row["finished"] == "True"
        and undisturbed(row) for row in parallel) and parallel:
     characters = sum(int(row["user_chars_typed"]) for row in parallel)
     print(f"TandemClick: {characters} characters preserved across {len(parallel)} parallel typing trials.")
