@@ -12,9 +12,9 @@ This repository holds the documentation, the issue tracker and the listing metad
 
 **Found TandemClick in VS Code's MCP server list or another directory?** That entry only reaches the app, so install TandemClick first. Then, in its setup, choose **An app on this Mac** (**An app on this PC** on Windows) and click **Connect automatically**: TandemClick replaces the directory's entry with its direct local connection, so no connection code is needed. Restart VS Code afterwards.
 
-## Does background computer use interrupt typing?
+## What can agents do while you type?
 
-In our Mac test, all four drivers kept the pointer still in their default modes. Three still lost keystrokes in the front window. [Compare Cua Driver, agent-desktop, Peekaboo and TandemClick](background-test/) using the raw CSV and a short Python script. You can reproduce the totals without installing a driver.
+In three Mac trials with TandemClick, two agents typed in separate apps while the window in front received all 207 test characters. TandemClick also copied and pasted in all three attempts without changing the user’s clipboard. [Compare the four tools on 13 tasks](background-test/) or [see how TandemClick 1.1.41 handles native menus](https://tandemclick.com/background-test/#menu-retest).
 
 ## Can three AI models draw at the same time on one Mac?
 

@@ -31,6 +31,17 @@ for group, runs in sorted(groups.items()):
 
 default = [row for (name, _, mode), group in groups.items()
            if name != "No tool (baseline)" and mode == "default" for row in group]
-missing = [row for row in default if int(row["chars_lost"]) > 0]
-print(f"Default modes: {len(missing)}/{len(default)} attempts lost text in the front window.")
-print(f"Of those, {sum(row['finished'] == 'True' for row in missing)} still finished the task.")
+parallel = [row for row in default if row["tool"] == "TandemClick" and row["task"] == "two_agents"]
+if all(row["finished"] == "True" and row["agents_changed_apps_at_the_same_time"] == "yes"
+       and undisturbed(row) for row in parallel) and parallel:
+    characters = sum(int(row["user_chars_typed"]) for row in parallel)
+    print(f"TandemClick: {characters} characters preserved across {len(parallel)} parallel typing trials.")
+
+print("Default modes | Clean completions / attempts (declined tasks marked separately)")
+for task in sorted({row["task"] for row in default}):
+    print(task)
+    for tool in sorted({row["tool"] for row in default}):
+        rows = [row for row in default if row["task"] == task and row["tool"] == tool]
+        passed = sum(row["finished"] == "True" and undisturbed(row) for row in rows)
+        declined = sum(row["tool_status"] == "refused" for row in rows)
+        print(f"  {tool}: {passed}/{len(rows)} ({declined} declined)")

@@ -1,6 +1,8 @@
 # Background computer use on macOS while someone types
 
-Does an agent leave the front window alone when it works behind it? In this test, all four drivers kept the pointer still in their default modes. The front window still lost characters with three of them.
+With TandemClick, two agents typed in separate apps while all 207 test characters reached a third window across three trials. The original clipboard also stayed intact in all three copy and paste trials. [See the results by task](https://tandemclick.com/background-test/#results-by-task).
+
+The data below covers the December 10 and 11 test of TandemClick 1.1.40. In a [separate menu retest with 1.1.41](https://tandemclick.com/background-test/#menu-retest), every typed character arrived in all four runs. With a typing pause, the selection succeeded three times. With continuous typing, the tool asked the agent to retry.
 
 [Download the 208 observations](runs.csv) or run `python3 background-test/summarize.py` from the repository root. The script recomputes these totals offline with Python 3 and the standard library. It does not install or run the drivers.
 
@@ -12,7 +14,7 @@ Does an agent leave the front window alone when it works behind it? In this test
 | Peekaboo 4.9.11 | 22/39 | 15/39 | 176 |
 | agent-desktop 1.4.1, headed | 25/39 | 0/39 | 1,159 |
 
-In default modes the front window lost characters in [11 of 156 attempts](https://tandemclick.com/background-test/#typing). In nine of those attempts the target task still succeeded. Checking only the target app would have missed the interruption. These totals exclude controls and the optional headed mode.
+The totals include refusals. The [task comparison](https://tandemclick.com/background-test/#results-by-task) marks tasks a tool declined in all three attempts.
 
 ## How to read the data
 
