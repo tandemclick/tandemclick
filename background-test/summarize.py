@@ -28,3 +28,9 @@ for group, runs in sorted(groups.items()):
     passed = sum(row["finished"] == "True" and undisturbed(row) for row in runs)
     lost = sum(int(row["chars_lost"]) for row in runs)
     print(" ".join(filter(None, group)), len(runs), done, passed, lost, sep=" | ")
+
+default = [row for (name, _, mode), group in groups.items()
+           if name != "No tool (baseline)" and mode == "default" for row in group]
+missing = [row for row in default if int(row["chars_lost"]) > 0]
+print(f"Default modes: {len(missing)}/{len(default)} attempts lost text in the front window.")
+print(f"Of those, {sum(row['finished'] == 'True' for row in missing)} still finished the task.")

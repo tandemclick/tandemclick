@@ -16,6 +16,10 @@ This repository holds the documentation, the issue tracker and the listing metad
 
 In our Mac test, all four drivers kept the pointer still in their default modes. Three still lost keystrokes in the front window. [Compare Cua Driver, agent-desktop, Peekaboo and TandemClick](background-test/) using the raw CSV and a short Python script. You can reproduce the totals without installing a driver.
 
+## Can three AI models draw at the same time on one Mac?
+
+Claude Opus 5.5, GPT-6.2 Astra and Gemini 4 Neon each drew a pelican riding a bicycle in a separate JS Paint window. All three used exactly 45 mouse actions. [See the three drawings and the recording](https://tandemclick.com/paint-test/) or [inspect the 135 actions and recompute the totals](paint-test/) offline.
+
 ## What every agent gets
 
 - **Its own cursor**, drawn on screen in its color with a name tag, so you see which agent is doing what.
