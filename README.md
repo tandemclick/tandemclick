@@ -10,7 +10,7 @@ TandemClick is a Mac app (Windows version in beta) that gives AI agents their ow
 
 This repository holds the documentation, the issue tracker and the listing metadata for TandemClick. The app itself is closed source and is downloaded from [tandemclick.com/download](https://tandemclick.com/download/).
 
-**Found TandemClick in VS Code's MCP server list or another directory?** That entry only reaches the app, so install TandemClick first. Then, in its setup, choose **An app on this Mac** (**An app on this PC** on Windows) and click **Connect automatically**: TandemClick replaces the directory's entry with its direct local connection, so no connection code is needed. Restart VS Code afterwards.
+**Found TandemClick in VS Code's MCP server list, [GitHub's MCP Registry](https://github.com/mcp/com.tandemclick/tandemclick) or another directory?** That entry only reaches the app, so install TandemClick first. Then, in its setup, choose **An app on this Mac** (**An app on this PC** on Windows) and click **Connect automatically**: TandemClick replaces the directory's entry with its direct local connection, so no connection code is needed. Restart VS Code afterwards.
 
 ## What can agents do while you type?
 
@@ -121,15 +121,23 @@ Claude and Codex have their own computer use, and there are good open-source dri
 | | TandemClick | Claude computer use | Codex computer use | Cua Driver, Peekaboo |
 | --- | --- | --- | --- | --- |
 | Clients | Any MCP client, plus claude.ai and ChatGPT in the browser | Claude Desktop, Cowork, Claude Code CLI | Codex and ChatGPT desktop app | Any MCP client |
-| Background on the Mac | Yes | Desktop and Cowork: yes. Claude Code CLI: hides other apps while it works | Yes | Cua Driver: yes. Peekaboo: some actions need foreground consent |
+| Background on the Mac | Yes | Yes, from macOS 15 | Yes | Cua Driver: yes. Peekaboo: some actions need foreground consent |
 | Several agents at once | Yes, each with its own cursor, keyboard and clipboard | Claude Code CLI: one session at a time | Not documented | Cua Driver: own cursor per session, shared keyboard and focus |
 | Own clipboard per agent | Yes | Not documented | Not documented | Cua Driver: no, it writes the system clipboard |
-| Windows | Beta, background windows | Claude Desktop | Takes over the pointer and foreground | Cua Driver: yes |
+| Windows | Beta, background windows | Claude Desktop, background mode documented | Takes over the pointer and foreground | Cua Driver: yes |
 | Price | $12.99/month or $69.99/year | Included in Claude plans that offer it | Included in ChatGPT plans that offer it | Free, MIT license |
 
 Where the others are the better choice: built-in computer use needs nothing extra if your plan and client have it; Cua Driver and Peekaboo are free, open source and scriptable; Cua Driver can use inactive Chrome tabs.
 
-**Looking for a ChatGPT Skydive alternative?** [Check access by Mac version, region and plan](https://tandemclick.com/guides/skydive-alternative/#check). For voice control, compare Skydive, Freefall and Opensky. For several agents working in separate windows, try TandemClick. It has no voice interface. [Watch the Windows test](https://tandemclick.com/guides/skydive-alternative/#windows) to see a form filled behind Notepad while typing continues in front.
+### ChatGPT Skydive alternative
+
+Which one fits depends on what you want to do:
+
+- **Talk to your computer for free:** [Freefall](https://github.com/walidboulanouar/freefall) on Apple silicon Macs, or [Opensky](https://github.com/saadkamal/opensky) on macOS, Windows and Linux.
+- **Let Claude, ChatGPT, Codex or Cursor work in other windows while you type, or run several agents at once:** TandemClick. It works with the AI plan you already have, has no weekly hour limit of its own and no voice control.
+- **Use OpenAI's own assistant:** Skydive, included in ChatGPT Pro outside the EEA, the UK and Switzerland, and in Business Premium.
+
+[Full comparison with limits, prices and regions](https://tandemclick.com/guides/skydive-alternative/) · [Windows test: a form filled behind Notepad while typing continues in front](https://tandemclick.com/guides/skydive-alternative/#windows)
 
 ## Limits
 

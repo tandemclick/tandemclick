@@ -4,8 +4,8 @@ There are several ways to let an AI agent use the apps on your computer. This pa
 
 ## Claude computer use
 
-- **Claude Desktop and Cowork** (macOS and Windows): on macOS it can work in the background while you keep working and generally waits while you type; outside background mode it hides your other windows. Available on Pro, Max and Ultra, and since November 2026 in beta for Team and Enterprise. Source: [code.claude.com/docs/en/desktop](https://code.claude.com/docs/en/desktop), [support.claude.com/en/articles/14128542](https://support.claude.com/en/articles/14128542).
-- **Claude Code CLI** (macOS only): a built-in `computer-use` MCP server. It hides other visible apps while Claude works and restores them after the turn, and only one session at a time can use the computer. Pro, Max or Ultra plan; not with an API key, Bedrock, Vertex or Foundry, and not in `claude -p`. Source: [code.claude.com/docs/en/computer-use](https://code.claude.com/docs/en/computer-use).
+- **Claude Desktop and Cowork** (macOS and Windows): it has a background mode in which it works while you keep working and generally waits while you type. Anthropic's Desktop docs name macOS 15 or later and Windows for it. We have not tested it on Windows. Outside background mode it hides your other windows. Available on Pro, Max and Ultra, and since November 2026 in beta for Team and Enterprise. Source: [code.claude.com/docs/en/desktop](https://code.claude.com/docs/en/desktop), [support.claude.com/en/articles/14128542](https://support.claude.com/en/articles/14128542).
+- **Claude Code CLI** (macOS only): a built-in `computer-use` MCP server. On macOS 15 or later with Claude Code 2.1.340 or later it works in the background. On older versions it hides other visible apps while Claude works. Only one session at a time can use the computer. Pro, Max or Ultra plan; not with an API key, Bedrock, Vertex or Foundry, and not in `claude -p`. Source: [code.claude.com/docs/en/computer-use](https://code.claude.com/docs/en/computer-use).
 - Claude Code applies control tiers per app category: view only for browsers and trading platforms, click only for terminals and IDEs, full control otherwise.
 
 ## Codex computer use
@@ -14,9 +14,17 @@ There are several ways to let an AI agent use the apps on your computer. This pa
 
 ## ChatGPT Skydive
 
-- A voice and text assistant in the ChatGPT desktop app for Mac, launched on 14 December 2026. It sends a live video of the desktop to OpenAI's model, clicks and types in your apps on your screen, and answers with text, drawings and annotations on an overlay. Your mouse and typing take priority and can pause it. It needs macOS 26 or later; Windows is announced but not available. Plans: ChatGPT Pro 100, Pro 200 and Pro 500, except in the EEA, the UK and Switzerland, and a Business Premium seat everywhere ChatGPT is available; not Plus. Usage shares the ChatGPT and Codex allowance, and listening counts even when you are silent. Sources: [openai.com/index/meet-skydive](https://openai.com/index/meet-skydive/), [help.openai.com/en/articles/20001745](https://help.openai.com/en/articles/20001745), checked on 17 December 2026.
+- A voice and text assistant in the ChatGPT desktop app, launched on 14 December 2026. It sends a live video of the desktop to OpenAI's model, clicks and types in your apps on your screen, and answers with text, drawings and annotations on an overlay. Your mouse and typing take priority and can pause it. It needs macOS 26 or later, or Windows 10 version 2004 or later including Windows 11 (rolling out since 18 December 2026). Plans: ChatGPT Pro 100, Pro 200 and Pro 500, except in the EEA, the UK and Switzerland, and a Business Premium seat everywhere ChatGPT is available. Until 2 January 2027 eligible Plus accounts outside those regions and Business Standard seats can try up to one hour a week. Usage shares the ChatGPT and Codex allowance, and listening counts even when you are silent. Sources: [openai.com/index/meet-skydive](https://openai.com/index/meet-skydive/), [help.openai.com/en/articles/20001745](https://help.openai.com/en/articles/20001745), [learn.chatgpt.com/docs/features/skydive](https://learn.chatgpt.com/docs/features/skydive), checked on 26 December 2026.
 
-For voice, [Freefall](https://github.com/walidboulanouar/freefall) offers a background mode on Apple silicon Macs and [Opensky](https://github.com/saadkamal/opensky) offers a Windows x64 download. We have not benchmarked either. [Compare the options and check Skydive eligibility](https://tandemclick.com/guides/skydive-alternative/).
+### Open-source Skydive alternatives
+
+| | Runs on | Voice | Good to know |
+| --- | --- | --- | --- |
+| [Freefall](https://github.com/walidboulanouar/freefall) (MIT) | macOS 14 or later on Apple silicon, previews for Windows and Linux | Yes | Any model, local ones included. Has a background mode. One agent acts at a time. |
+| [Opensky](https://github.com/saadkamal/opensky) (MIT) | macOS, Windows, Linux | Yes | ChatGPT sign-in, API keys or a local model. Typing can pause it, moving the mouse does not. |
+| TandemClick (paid, 7-day trial) | macOS 15 or later, Windows 10 and 11 in beta | No | Several agents in separate windows with the AI you already use. |
+
+[We ran five tasks with Freefall and TandemClick](https://tandemclick.com/guides/freefall-vs-tandemclick/#test). [Compare the options and check Skydive eligibility](https://tandemclick.com/guides/skydive-alternative/).
 
 ## Open-source drivers
 

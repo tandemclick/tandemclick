@@ -18,6 +18,26 @@ We ran the three tasks in order for 100 rounds on macOS 26.6.2 in a virtual mach
 
 [Download the task totals](runs-100.csv) or [read the measurement method](https://tandemclick.com/background-test/#input-checks). The file contains one summary per task. The sharing columns count trials before, during and after the change. The overlap column only applies to the two-agent task. The Python script sums these totals separately from the earlier comparison.
 
+## December 26, 2026. Freefall and TandemClick on five tasks
+
+Freefall 0.3.1 and TandemClick 1.1.45 each tried five tasks three times in a fully covered window on macOS 26.6.2 in a virtual machine, while a script typed in front. Freefall ran in Background mode with Private mode for the target app.
+
+| Task | Freefall 0.3.1 | TandemClick 1.1.45 |
+| --- | ---: | ---: |
+| Click a button | 3/3 | 3/3 |
+| Fill in a text field | 3/3 | 3/3 |
+| Copy one field and paste it into another | 0/3 | 3/3 |
+| Move a slider | 0/3 (drag) | 3/3 (value set) |
+| Draw a line in a paint app in Safari | 0/3 | 3/3 |
+
+- A script stood in for the model. Freefall sent it the usual prompt with its element list and carried out the reply, for example `press #7`. TandemClick got the same tasks as MCP calls. The slider steps differ because TandemClick can set a value directly.
+- In the nine unfinished runs Freefall reported every step as ok while the target did not change.
+- In all 30 runs the pointer stayed still, the active app and the window with keyboard focus stayed the same and no typed character was lost.
+- The system clipboard changed in five runs, three with Freefall and two with TandemClick, all on tasks that do not use it. The virtual machine shared its clipboard with the host, so we draw no conclusion from that column.
+- We did not test Freefall's Drive mode, visible windows or a real model. Three runs per task are too few to rank the tools for other apps.
+
+[Download the 30 runs](runs-freefall.csv) or [read the full comparison](https://tandemclick.com/guides/freefall-vs-tandemclick/#test).
+
 ## December 10 and 11, 2026. Four tools on 13 tasks
 
 The data below covers the December 10 and 11 test of TandemClick 1.1.40. In a [separate menu retest with 1.1.41](https://tandemclick.com/background-test/#menu-retest), every typed character arrived in all four runs. With a typing pause, the selection succeeded three times. With continuous typing, the tool asked the agent to retry.
@@ -43,6 +63,6 @@ TandemClick ran the test on December 10 and 11, 2026 in a macOS 26.6.2 virtual m
 - **chars_lost** counts missing characters while the driver ran. Durations and the amount typed varied. Absolute losses are not comparable error rates.
 - **agents_changed_apps_at_the_same_time** applies only to the two-agent task. The original calculation included the initial empty fields. Disregard this column. Rechecking the actual edits confirmed overlap in all three TandemClick 1.1.40 runs. In the default modes of Cua Driver and agent-desktop, at least one field changed in a single step each time, so overlap could not be established.
 
-This measures scripted input on one Mac. The sample is too small to rank tools for other apps. No language model selected actions. The data does not cover Windows, Skydive, Freefall or Opensky.
+This measures scripted input on one Mac. The sample is too small to rank tools for other apps. No language model selected actions. This comparison does not cover Windows, Skydive, Freefall or Opensky.
 
 [Results by task and measurement method](https://tandemclick.com/background-test/) · [Separate retest after the menu fix in 1.1.41](https://tandemclick.com/background-test/#menu-retest) · [Windows recording](https://tandemclick.com/guides/claude-computer-use-windows/#the-recording-an-agent-fills-in-a-form-behind-your-note)
