@@ -24,6 +24,18 @@ There are several ways to let an AI agent use the apps on your computer. This pa
 | [Opensky](https://github.com/saadkamal/opensky) (MIT) | macOS, Windows, Linux | Yes | ChatGPT sign-in, API keys or a local model. Typing can pause it, moving the mouse does not. |
 | TandemClick (paid, 7-day trial) | macOS 15 or later, Windows 10 and 11 in beta | No | Several agents in separate windows with the AI you already use. |
 
+**OpenSkydive is not one project.** On 28 December 2026 GitHub listed 78 repositories with "openskydive" in the name that were created since Skydive's launch. We found none in OpenAI's account. We downloaded five that offer a finished app and checked who signed the files. We did not run them. The descriptions come from each README.
+
+| Project | What it is for | Mac download | Windows download |
+| --- | --- | --- | --- |
+| [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) 0.1.4 | Voice and text, also with a Claude or ChatGPT plan through Claude Code or Codex | Signed and notarized | Not signed |
+| [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) 0.6.6 | Voice and text, offline speech recognition for English and Mandarin | Signed and notarized | Not signed |
+| [ThinkFlowLab/openSkydive](https://github.com/ThinkFlowLab/openSkydive) 0.3.4 | Voice, text and MCP, hosted or local models | Not from a registered Apple developer, macOS rejects it at first | Not signed |
+| [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) 0.1.66 | Several agents over MCP in background windows, the closest to TandemClick | Signed and notarized | Not signed |
+| [cyanseek/OpenSkydive-Windows](https://github.com/cyanseek/OpenSkydive-Windows) 0.12.0 | Voice, text and MCP on Windows | None | Not signed |
+
+In the same check both downloads of Opensky 0.9.19 were signed and those of Freefall 0.3.2 were not. A signature shows who published an app, not that it is safe. [How to check your own copy](https://tandemclick.com/guides/skydive-alternative/#openskydive).
+
 [We ran five tasks with Freefall and TandemClick](https://tandemclick.com/guides/freefall-vs-tandemclick/#test). [Compare the options and check Skydive eligibility](https://tandemclick.com/guides/skydive-alternative/).
 
 ## Open-source drivers
