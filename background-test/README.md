@@ -18,6 +18,26 @@ We ran the three tasks in order for 100 rounds on macOS 26.6.2 in a virtual mach
 
 [Download the task totals](runs-100.csv) or [read the measurement method](https://tandemclick.com/background-test/#input-checks). The file contains one summary per task. The sharing columns count trials before, during and after the change. The overlap column only applies to the two-agent task. The Python script sums these totals separately from the earlier comparison.
 
+## December 31, 2026. Freefall 0.6.0
+
+Freefall 0.6.0 repeated the five tasks of December 26 with the same method, on the same virtual Mac with macOS 26.6.2. TandemClick was not run again.
+
+| Task | Freefall 0.6.0 | Freefall 0.3.1 (December 26) |
+| --- | ---: | ---: |
+| Click a button | 3/3 | 3/3 |
+| Fill in a text field | 3/3 (field focused first) | 3/3 |
+| Copy one field and paste it into another | 0/3 | 0/3 |
+| Move a slider | 0/3 (drag) | 0/3 (drag) |
+| Draw a line in a paint app in Safari | 0/3 | 0/3 |
+
+- Typing straight into the field while a button had the focus made Freefall ask for approval. Nobody answered, so it sent nothing in three further runs, listed as `type_without_focus`.
+- In the nine unfinished runs Freefall reported the steps it sent as ok while the target did not change. In the drawing task it sent six of seven strokes, its limit for one turn.
+- For copy and paste the script clicked into each field before the shortcuts, as the 0.6.0 prompt asks. On December 26 it focused the fields.
+- In all 18 runs the pointer stayed still, the active app and the window with keyboard focus stayed the same, no typed character was lost and the system clipboard did not change.
+- Arrow keys on the slider, Drive mode, visible windows and a real model were not tested.
+
+[Download all 48 runs](runs-freefall.csv) or [read the full comparison](https://tandemclick.com/guides/freefall-vs-tandemclick/#test).
+
 ## December 26, 2026. Freefall and TandemClick on five tasks
 
 Freefall 0.3.1 and TandemClick 1.1.45 each tried five tasks three times in a fully covered window on macOS 26.6.2 in a virtual machine, while a script typed in front. Freefall ran in Background mode with Private mode for the target app.
@@ -36,7 +56,7 @@ Freefall 0.3.1 and TandemClick 1.1.45 each tried five tasks three times in a ful
 - The system clipboard changed in five runs, three with Freefall and two with TandemClick, all on tasks that do not use it. The virtual machine shared its clipboard with the host, so we draw no conclusion from that column.
 - We did not test Freefall's Drive mode, visible windows or a real model. Three runs per task are too few to rank the tools for other apps.
 
-[Download the 30 runs](runs-freefall.csv) or [read the full comparison](https://tandemclick.com/guides/freefall-vs-tandemclick/#test).
+[Download the runs](runs-freefall.csv) or [read the full comparison](https://tandemclick.com/guides/freefall-vs-tandemclick/#test).
 
 ## December 10 and 11, 2026. Four tools on 13 tasks
 

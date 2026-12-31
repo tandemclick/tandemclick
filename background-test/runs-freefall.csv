@@ -29,3 +29,21 @@ TandemClick,1.1.45,default,2026-12-26,macOS 26.6.2,slider,3,True,ok,0,0,0,False,
 TandemClick,1.1.45,default,2026-12-26,macOS 26.6.2,canvas,1,True,ok,0,0,0,False,0,0,58,1
 TandemClick,1.1.45,default,2026-12-26,macOS 26.6.2,canvas,2,True,ok,0,0,0,False,0,0,58,1
 TandemClick,1.1.45,default,2026-12-26,macOS 26.6.2,canvas,3,True,ok,0,0,0,False,0,0,58,2
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,click,1,True,ok,0,0,0,False,0,0,91,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,click,2,True,ok,0,0,0,False,0,0,91,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,click,3,True,ok,0,0,0,False,0,0,91,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,type,1,True,ok,0,0,0,False,0,0,91,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,type,2,True,ok,0,0,0,False,0,0,91,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,type,3,True,ok,0,0,0,False,0,0,91,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,type_without_focus,1,False,approval requested,0,0,0,False,0,0,128,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,type_without_focus,2,False,approval requested,0,0,0,False,0,0,127,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,type_without_focus,3,False,approval requested,0,0,0,False,0,0,127,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,copy_paste,1,False,ok,0,0,0,False,0,0,109,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,copy_paste,2,False,ok,0,0,0,False,0,0,109,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,copy_paste,3,False,ok,0,0,0,False,0,0,110,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,slider,1,False,ok,0,0,0,False,0,0,73,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,slider,2,False,ok,0,0,0,False,0,0,73,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,slider,3,False,ok,0,0,0,False,0,0,73,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,canvas,1,False,ok,0,0,0,False,0,0,92,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,canvas,2,False,ok,0,0,0,False,0,0,92,0
+Freefall,0.6.0,background-private,2026-12-31,macOS 26.6.2,canvas,3,False,ok,0,0,0,False,0,0,92,0
