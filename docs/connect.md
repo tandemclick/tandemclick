@@ -68,7 +68,16 @@ args = ["mcp"]
 }
 ```
 
-**opencode, Gemini CLI, Zed, GitHub Copilot CLI:** add a local (stdio) server named `tandemclick` with the command above and the single argument `mcp`, in the format of the client's own MCP settings.
+**opencode** (version 2, in your project folder; add `--global` after `tandemclick` for all projects):
+
+```
+opencode mcp add tandemclick -- /Applications/TandemClick.app/Contents/MacOS/TandemClick mcp
+opencode mcp list
+```
+
+By default opencode uses MCP tools without asking. Add a permission rule for `tandemclick_*` with the effect `ask` to approve each action. Tested with opencode 2.7.0 on macOS: https://tandemclick.com/guides/opencode-computer-use/
+
+**Gemini CLI, Zed, GitHub Copilot CLI:** add a local (stdio) server named `tandemclick` with the command above and the single argument `mcp`, in the format of the client's own MCP settings.
 
 The server needs TandemClick's setup to have run once on this computer (permissions on the Mac, trial or license). Every MCP connection is its own agent with its own cursor, keyboard and clipboard, so several clients and sessions can work at the same time.
 
